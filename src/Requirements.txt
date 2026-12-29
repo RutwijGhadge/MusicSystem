@@ -1,0 +1,24 @@
+Problem Statement
+Users can -
+- Register and create their profiles
+- Browse artists and songs
+- Search for Songs
+- Add Songs to their playlists
+- Create Multiple Playlists
+- Play , pause and resume songs
+- Add songs to their personal music library
+- View their playlists and library
+
+Core Entity
+User
+PlayList
+Song
+Library
+Artist
+
+Relationship
+Artist : Song - 1:M
+(1 song belong to 1 Artist as per our design)
+Library : Song - 1:M
+User:Library :- M : 1
+Playlist: song - 1:M
